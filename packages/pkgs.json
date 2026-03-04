@@ -1,0 +1,52 @@
+[
+ {
+  "path": "/packages/system/FreeRTOS_Wrapper", 
+  "ver": "latest", 
+  "name": "FREERTOS_WRAPPER"
+ }, 
+ {
+  "path": "/packages/peripherals/sensors/aht10", 
+  "ver": "latest", 
+  "name": "AHT10"
+ }, 
+ {
+  "path": "/packages/arduino/RTduino", 
+  "ver": "latest", 
+  "name": "RTDUINO"
+ }, 
+ {
+  "path": "/packages/arduino/projects/Arduino-Sensor-Kit", 
+  "ver": "latest", 
+  "name": "ARDUINO_SENSOR_KIT"
+ }, 
+ {
+  "path": "/packages/arduino/sensors/Seeed-BMP280", 
+  "ver": "latest", 
+  "name": "ARDUINO_SEEED_BMP280"
+ }, 
+ {
+  "path": "/packages/arduino/sensors/Seeed-LIS3DHTR", 
+  "ver": "latest", 
+  "name": "ARDUINO_SEEED_LIS3DHTR"
+ }, 
+ {
+  "path": "/packages/arduino/sensors/Adafruit-Sensor", 
+  "ver": "latest", 
+  "name": "ARDUINO_ADAFRUIT_SENSOR"
+ }, 
+ {
+  "path": "/packages/arduino/sensors/Adafruit-AHTX0", 
+  "ver": "latest", 
+  "name": "ARDUINO_ADAFRUIT_AHTX0"
+ }, 
+ {
+  "path": "/packages/arduino/display/U8g2_Arduino", 
+  "ver": "latest", 
+  "name": "ARDUINO_U8G2"
+ }, 
+ {
+  "path": "/packages/arduino/signalio/Adafruit-BusIO", 
+  "ver": "latest", 
+  "name": "ARDUINO_ADAFRUIT_BUSIO"
+ }
+]
